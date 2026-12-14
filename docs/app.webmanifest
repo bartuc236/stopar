@@ -1,0 +1,11 @@
+{
+  "name": "Stopař",
+  "short_name": "Stopař",
+  "lang": "cs",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#12654e",
+  "background_color": "#151c18",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]
+}

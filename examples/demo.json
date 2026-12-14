@@ -1,0 +1,405 @@
+{
+  "version": 1,
+  "filters": {
+    "pageSources": {
+      "Historie Chrome": {
+        "history": "Návštěvy v Chromu"
+      },
+      "Vyhledávání": {
+        "activity-visit": "Návštěvy zaznamenané Googlem při vyhledávání"
+      },
+      "Záložky": {
+        "bookmark": "Záložky"
+      },
+      "Relace TYPE_PHONE": {
+        "session-current": "Uložené karty"
+      },
+      "Obrázky": {
+        "activity-link": "Obrázky"
+      }
+    },
+    "querySources": {
+      "Vyhledávání": "Webové hledání Google",
+      "Obrázky": "Obrázky"
+    },
+    "defaultPages": [
+      "Návštěvy v Chromu",
+      "Návštěvy zaznamenané Googlem při vyhledávání"
+    ],
+    "defaultQueries": [
+      "Webové hledání Google"
+    ]
+  },
+  "pages": [
+    {
+      "id": "p-1ab70129b939c3a512fe469f",
+      "url": "https://kuchyne.example/recept/kolac?porce=4",
+      "domain": "kuchyne.example",
+      "originalUrls": [
+        "https://kuchyne.example/recept/kolac?porce=4&utm_source=ukazka",
+        "https://kuchyne.example/recept/kolac?porce=4"
+      ],
+      "titles": [
+        "Švestkový koláč pro čtyři"
+      ],
+      "evidence": [
+        [
+          "Historie Chrome",
+          "history",
+          1793347200000,
+          0,
+          0,
+          0
+        ],
+        [
+          "Historie Chrome",
+          "history",
+          1796803290000,
+          1,
+          0,
+          1
+        ],
+        [
+          "Vyhledávání",
+          "activity-visit",
+          1796803260000,
+          1,
+          0,
+          1
+        ],
+        [
+          "Vyhledávání",
+          "activity-visit",
+          1757923240000,
+          1,
+          0,
+          4
+        ]
+      ],
+      "title": "Švestkový koláč pro čtyři",
+      "visitTimes": [
+        1793347200000,
+        1796803290000
+      ],
+      "nearSearch": true,
+      "visitCount": 2,
+      "firstVisit": 1757923240000,
+      "lastVisit": 1796803290000,
+      "sources": [
+        "Historie Chrome",
+        "Vyhledávání"
+      ],
+      "category": "Recepty a vaření",
+      "score": 112,
+      "reasons": [
+        [
+          12,
+          "Konkrétní cesta na webu"
+        ],
+        [
+          15,
+          "Recept, produkt nebo informační obsah"
+        ],
+        [
+          6,
+          "Málo návštěv v historii Chrome"
+        ],
+        [
+          15,
+          "Návrat po nejméně 30 dnech"
+        ],
+        [
+          12,
+          "Návštěva blízko data ztráty"
+        ],
+        [
+          4,
+          "Návštěva krátce po hledání"
+        ],
+        [
+          -2,
+          "Původní adresa se sledovacím parametrem"
+        ]
+      ]
+    },
+    {
+      "id": "p-00707527358ca8d2ad723f68",
+      "url": "https://kuchyne.example/obchod/kosik",
+      "domain": "kuchyne.example",
+      "originalUrls": [
+        "https://kuchyne.example/obchod/kosik"
+      ],
+      "titles": [],
+      "evidence": [
+        [
+          "Historie Chrome",
+          "history",
+          1796803310000,
+          0,
+          null,
+          2
+        ]
+      ],
+      "title": null,
+      "visitTimes": [
+        1796803310000
+      ],
+      "visitCount": 1,
+      "firstVisit": 1796803310000,
+      "lastVisit": 1796803310000,
+      "sources": [
+        "Historie Chrome"
+      ],
+      "category": "Nakupování",
+      "score": 65,
+      "reasons": [
+        [
+          12,
+          "Konkrétní cesta na webu"
+        ],
+        [
+          15,
+          "Recept, produkt nebo informační obsah"
+        ],
+        [
+          6,
+          "Málo návštěv v historii Chrome"
+        ],
+        [
+          12,
+          "Návštěva blízko data ztráty"
+        ],
+        [
+          -30,
+          "Přihlášení, košík nebo přesměrování"
+        ]
+      ]
+    },
+    {
+      "id": "p-efc62cb9bc73c451689e1b1c",
+      "url": "https://vylet.example/trasy/les",
+      "domain": "vylet.example",
+      "originalUrls": [
+        "https://vylet.example/trasy/les"
+      ],
+      "titles": [
+        "Trasa lesem"
+      ],
+      "evidence": [
+        [
+          "Záložky",
+          "bookmark",
+          null,
+          0,
+          0,
+          0
+        ]
+      ],
+      "title": "Trasa lesem",
+      "visitTimes": [],
+      "visitCount": 0,
+      "firstVisit": null,
+      "lastVisit": null,
+      "sources": [
+        "Záložky"
+      ],
+      "category": "Mapy a místa",
+      "score": 62,
+      "reasons": [
+        [
+          12,
+          "Konkrétní cesta na webu"
+        ]
+      ]
+    },
+    {
+      "id": "p-4b15aabcdec3a91ba32ccdcb",
+      "url": "chrome://newtab/",
+      "domain": "newtab",
+      "originalUrls": [
+        "chrome://newtab/"
+      ],
+      "titles": [],
+      "evidence": [
+        [
+          "Relace TYPE_PHONE",
+          "session-current",
+          1796803200000,
+          0,
+          null,
+          "1:0"
+        ]
+      ],
+      "title": null,
+      "visitTimes": [],
+      "visitCount": 0,
+      "firstVisit": null,
+      "lastVisit": null,
+      "sources": [
+        "Relace TYPE_PHONE"
+      ],
+      "category": "Ostatní",
+      "score": 20,
+      "reasons": [
+        [
+          20,
+          "Aktuální navigace v exportované relaci"
+        ],
+        [
+          -50,
+          "Interní nebo neotevíratelná adresa"
+        ]
+      ]
+    },
+    {
+      "id": "p-c54fe0c63053c104aa01db5c",
+      "url": "https://peceni.example/svestky",
+      "domain": "peceni.example",
+      "originalUrls": [
+        "https://peceni.example/svestky"
+      ],
+      "titles": [
+        "Švestkové recepty"
+      ],
+      "evidence": [
+        [
+          "Vyhledávání",
+          "activity-visit",
+          1757923255000,
+          0,
+          0,
+          5
+        ]
+      ],
+      "title": "Švestkové recepty",
+      "visitTimes": [],
+      "nearSearch": true,
+      "visitCount": 0,
+      "firstVisit": 1757923255000,
+      "lastVisit": 1757923255000,
+      "sources": [
+        "Vyhledávání"
+      ],
+      "category": "Recepty a vaření",
+      "score": 81,
+      "reasons": [
+        [
+          12,
+          "Konkrétní cesta na webu"
+        ],
+        [
+          15,
+          "Recept, produkt nebo informační obsah"
+        ],
+        [
+          4,
+          "Návštěva krátce po hledání"
+        ]
+      ]
+    },
+    {
+      "id": "p-9b33944931d781292bdc4f30",
+      "url": "https://obchod.example/produkt/42",
+      "domain": "obchod.example",
+      "originalUrls": [
+        "https://obchod.example/produkt/42"
+      ],
+      "titles": [
+        "Barefoot boty"
+      ],
+      "evidence": [
+        [
+          "Obrázky",
+          "activity-link",
+          1757923200000,
+          0,
+          0,
+          0
+        ]
+      ],
+      "title": "Barefoot boty",
+      "visitTimes": [],
+      "visitCount": 0,
+      "firstVisit": null,
+      "lastVisit": null,
+      "sources": [
+        "Obrázky"
+      ],
+      "category": "Boty a obuv",
+      "score": 50,
+      "reasons": [
+        [
+          12,
+          "Konkrétní cesta na webu"
+        ],
+        [
+          -12,
+          "Pouze odkaz v doplňkové aktivitě"
+        ]
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "id": "q-d88d07735491bd9144bc306c",
+      "text": "švestkový koláč",
+      "events": [
+        {
+          "time": 1796803200000,
+          "source": "Vyhledávání",
+          "row": 0,
+          "url": null,
+          "near": [
+            "p-1ab70129b939c3a512fe469f"
+          ]
+        },
+        {
+          "time": 1757923200000,
+          "source": "Vyhledávání",
+          "row": 2,
+          "url": null,
+          "near": [
+            "p-1ab70129b939c3a512fe469f",
+            "p-c54fe0c63053c104aa01db5c"
+          ]
+        }
+      ],
+      "category": "Recepty a vaření"
+    },
+    {
+      "id": "q-529fc01bab9313fe09d20519",
+      "text": "jak vybrat lucernu",
+      "events": [
+        {
+          "time": 1796799600000,
+          "source": "Vyhledávání",
+          "row": 3,
+          "url": null,
+          "near": []
+        }
+      ],
+      "category": "Neurčeno"
+    },
+    {
+      "id": "q-53fd45213e7b327563cb966b",
+      "text": "dětské zimní boty",
+      "events": [
+        {
+          "time": 1757836800000,
+          "source": "Vyhledávání",
+          "row": 6,
+          "url": null,
+          "near": []
+        },
+        {
+          "time": 1796803200000,
+          "source": "Obrázky",
+          "row": 0,
+          "url": null,
+          "near": []
+        }
+      ],
+      "category": "Boty a obuv"
+    }
+  ]
+}

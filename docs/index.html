@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <title>Stopař — znovunajdi svoje stránky</title>
+  <meta name="theme-color" content="#12654e">
+  <link rel="icon" href="icon.svg">
+  <link rel="manifest" href="app.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="top wrap">
+    <a class="brand" href="#prehled"><span aria-hidden="true">↗</span> Stopař</a>
+    <label class="theme">Motiv <select id="theme"><option value="auto">Podle zařízení</option><option value="light">Světlý</option><option value="dark">Tmavý</option></select></label>
+  </header>
+  <main class="wrap" id="app" aria-busy="true"><p>Načítám Stopaře…</p></main>
+  <button id="update" class="toast" hidden>Nová verze je připravena. Aktualizovat</button>
+  <aside class="toast" id="notice" hidden><span role="status" id="message"></span><button id="dismiss" aria-label="Zavřít oznámení">×</button></aside>
+  <input id="dataset-file" type="file" accept=".json,.gz,application/json,application/gzip" hidden>
+  <input id="progress-file" type="file" accept=".json,application/json" hidden>
+  <noscript>Stopař potřebuje povolený JavaScript. Data zpracovává přímo v tomto prohlížeči.</noscript>
+</body>
+</html>
